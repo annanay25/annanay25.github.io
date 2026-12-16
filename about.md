@@ -4,7 +4,7 @@ title: About
 permalink: /about/
 ---
 
-I am a Staff Software Engineer on the AI/ML team at Grafana Labs. I am passionate about building data-driven systems that have a positive impact on society.
+I am a Staff Software Engineer on the Knowledge Graph team at Grafana Labs. I am passionate about building data-driven systems that have a positive impact on society.
 
 I'm currently working alongside an amazing team to build an Agentic LLM that lives inside Grafana and helps you build dashboards, run investigations and reason about your telemetry data.
 
@@ -12,6 +12,7 @@ Previously I:
 - co-created [Grafana Tempo](https://github.com/grafana/tempo/): a high performance, open source, distributed tracing backend.
 - was a Graduate student in Computer Science at Cornell University. Read about my Fall 2022 semester [here]([url](https://annanay.dev/Cornell-Tech-Fall-Wrapped/)).
 - have given talks at
+  - ObservabilityCON on the Road Bengaluru 2026: [Why observability is the key to trusting your AI agents](https://grafana.com/events/observabilitycon-on-the-road/2026/bengaluru/)
   - KubeCON India 2025: [Auto-instrumentation for GPU performance using eBPF](https://youtu.be/eEBAFyLB9Zg?si=8HS9tSWTVuahkzcq)
   - FOSDEM 2025: [Auto-instrumentation for GPU performance using eBPF](https://archive.fosdem.org/2025/schedule/event/fosdem-2025-5162-auto-instrumentation-for-gpu-performance-using-ebpf/).
   - KubeCON 2021: [Jaeger Deep Dive - Yuri Shkuro, Facebook, Pavol Loffay, Red Hat & **Annanay Agarwal, Grafana Labs**](https://www.youtube.com/watch?v=dv77X0PSW00).
